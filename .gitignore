@@ -1,0 +1,77 @@
+# Build directories
+builddir/
+build/
+obj/
+bin/
+
+# Compiled binaries
+xdebug
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test artifacts
+test_input.bin
+test.bin
+*.test
+
+# Meson files
+.mesonpy-*
+meson-logs/
+meson-private/
+
+# Core dumps
+core
+core.*
+
+# Coverage files
+*.gcov
+*.gcda
+*.gcno
+
+# Static analysis
+cppcheck-*
+scan-build-*
+
+# Package files
+*.tar.gz
+*.zip
+*.deb
+*.rpm
+
+# Documentation build
+docs/_build/
+docs/html/
+docs/latex/
+
+# Python cache (if any Python scripts are added)
+__pycache__/
+*.pyc
+*.pyo
